@@ -45,10 +45,10 @@ public class ContactManager
     {
         ContactManager manager = new ContactManager();
 
-        manager.addContact(new Contact("Maya Patel", "555-0101", "maya@example.com"));
-        manager.addContact(new Contact("Sam Lee", "555-0102", "sam@example.com"));
-        manager.addContact(new Contact("Alex Kim", "555-0103", "alex@example.com"));
-        manager.addContact(new Contact("Jordan Brooks", "555-0104", "jordan@example.com"));
+        manager.addContact(new Contact("Maya Patel", "555-0101"));
+        manager.addContact(new Contact("Sam Lee", "555-0102"));
+        manager.addContact(new Contact("Alex Kim", "555-0103"));
+        manager.addContact(new Contact("Jordan Brooks", "555-0104"));
 
         manager.printAll("All contacts sorted by name:");
 
