@@ -42,4 +42,15 @@ public class ContactTest
     {
         assertTrue(contact.toString().contains("+1 617 555 0101"));
     }
+
+    @Test
+    void twoContacts_withSameName_keepTheirOwnPhone()
+    {
+        Contact first = new Contact("Sam Lee", "555-0001");
+        Contact second = new Contact("Sam Lee", "555-0002");
+
+        assertNotSame(first, second);
+        assertEquals("555-0001", first.getPhone());
+        assertEquals("555-0002", second.getPhone());
+    }
 }
